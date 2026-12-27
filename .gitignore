@@ -10,3 +10,6 @@ node_modules/
 *.log
 .DS_Store
 Thumbs.db
+
+# 仅保留在本地的测试与临时脚本
+test/
