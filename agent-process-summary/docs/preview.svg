@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" role="img" aria-label="Agent process summary preview">
+  <rect width="960" height="540" fill="#F6F7F9"/>
+  <rect x="60" y="48" width="840" height="444" rx="18" fill="#FFFFFF" stroke="#E3E5EA"/>
+
+  <text x="92" y="92" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-size="15" font-weight="600" fill="#3B3F46">会话</text>
+  <line x1="60" y1="112" x2="900" y2="112" stroke="#EEF0F3"/>
+
+  <!-- user message -->
+  <rect x="596" y="136" width="272" height="44" rx="12" fill="#EAF0FF"/>
+  <text x="620" y="164" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-size="14" fill="#27303F">帮我修一下登录测试</text>
+
+  <!-- process cards -->
+  <rect x="92" y="204" width="320" height="34" rx="8" fill="#FAFBFC" stroke="#E7E9EE"/>
+  <circle cx="110" cy="221" r="5" fill="#7C8AA5"/>
+  <text x="124" y="226" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-size="12.5" fill="#4A5263">读取 src/auth/login.js</text>
+
+  <rect x="92" y="248" width="420" height="34" rx="8" fill="#FAFBFC" stroke="#E7E9EE"/>
+  <circle cx="110" cy="265" r="5" fill="#7C8AA5"/>
+  <text x="124" y="270" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-size="12.5" fill="#4A5263">执行命令 npm test -- login（失败：1 failed）</text>
+
+  <rect x="92" y="292" width="300" height="34" rx="8" fill="#FAFBFC" stroke="#E7E9EE"/>
+  <circle cx="110" cy="309" r="5" fill="#7C8AA5"/>
+  <text x="124" y="314" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-size="12.5" fill="#4A5263">修改 src/auth/login.js</text>
+
+  <!-- the summary row this plugin adds -->
+  <rect x="92" y="344" width="700" height="38" rx="9" fill="#F8FAFF" stroke="#D7E2FF"/>
+  <text x="108" y="369" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-size="14" fill="#5B8CFF">✦</text>
+  <text x="130" y="369" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-size="13" fill="#3B4A63">读取了登录模块并运行测试，发现失败后修改代码重新验证。</text>
+
+  <!-- assistant reply -->
+  <text x="92" y="416" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-size="13.5" fill="#27303F">已修复登录测试：问题出在会话校验顺序，现已通过全部用例。</text>
+
+  <line x1="60" y1="446" x2="900" y2="446" stroke="#EEF0F3"/>
+  <text x="92" y="474" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-size="12" fill="#8A93A5">一条回复一行概述 · 无中间过程时不显示 · 生成中显示「正在总结这段过程…」</text>
+</svg>

@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Desktop notifications",
+    "description": "Shows a Windows toast when a background agent needs a permission decision or asks you a question."
+  }
+}

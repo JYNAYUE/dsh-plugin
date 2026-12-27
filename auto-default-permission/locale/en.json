@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Auto review as default permission",
+    "description": "Adds Auto review (experimental) to the default session permission selector and makes new sessions actually start with it.",
+    "detail": "docs/DETAIL.md"
+  }
+}

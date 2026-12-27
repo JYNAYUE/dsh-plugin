@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "桌面通知",
+    "description": "agent 需要权限确认或向你提问时，弹出 Windows 右下角通知，方便你在后台运行时及时发现并回到 Harness 处理。"
+  }
+}

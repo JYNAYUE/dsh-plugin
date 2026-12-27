@@ -1,0 +1,14 @@
+- insert:
+    - id: agent-process-summary
+      name: '@local/dsh-agent-process-summary'
+      config:
+        maxSteps: 60
+        maxDetailChars: 2000
+        modelSummary:
+          mode: model
+          provider: ''
+          model: ''
+          maxChars: 2000
+          timeoutMs: 15000
+          backfill: 2
+          instructions: ''

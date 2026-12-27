@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36" fill="none">
+  <defs>
+    <linearGradient id="adpShieldFill" x1="7" y1="5" x2="29" y2="31" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#4F8EF7"/>
+      <stop offset="1" stop-color="#2BB7A6"/>
+    </linearGradient>
+  </defs>
+  <path d="M18 3.8 29.2 7.9v8.7c0 7.4-4.5 12.7-11.2 15.6C11.3 29.3 6.8 24 6.8 16.6V7.9L18 3.8Z" fill="url(#adpShieldFill)"/>
+  <path d="m12.8 18.1 3.6 3.5 7-7.2" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

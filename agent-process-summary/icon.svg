@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36" role="img" aria-label="Agent process summary">
+  <path d="M8.5 5.5h19a5 5 0 0 1 5 5v9a5 5 0 0 1-5 5H18.6l-6.1 5v-5H8.5a5 5 0 0 1-5-5v-9a5 5 0 0 1 5-5Z" fill="none" stroke="#5B8CFF" stroke-width="2.2" stroke-linejoin="round"/>
+  <path d="M10.5 14.2h15" stroke="#5B8CFF" stroke-width="2.6" stroke-linecap="round"/>
+  <path d="M10.5 20.4h8.4" stroke="#8FB2FF" stroke-width="2.2" stroke-linecap="round"/>
+</svg>

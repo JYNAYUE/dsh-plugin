@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Continue failed runs",
+    "description": "Adds a Continue button under the newest failed Turn when the model server, the network, rate limiting, the account balance, or the DSH process interrupted generation. Where DSH accepts a native empty-prompt continuation the plugin uses it, so the original request is not duplicated and no extra message appears; balance and crash recoveries send one short visible continuation message instead. The button hides once a newer Turn starts, and it never appears for user stops, authentication failures, or context-window errors.",
+    "detail": "docs/DETAIL.md"
+  }
+}

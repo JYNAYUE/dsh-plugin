@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Session categories",
+    "description": "Organize conversations by topic in a cleaner sidebar: search and file conversations inline, or drag one onto a category. The management page supports re-parenting existing categories, renaming, deleting and reviewing uncategorized work. AI classification processes uncategorized conversations (optionally reclassifying existing AI results), never overwrites manual categories, and records provider-reported token usage for each run. Source rules still group Codex and subagent sessions. Legacy workspace-default fields are kept only for data compatibility and are no longer exposed or inherited. Data stays at DSH_HOME/session-categories/state.json."
+  }
+}

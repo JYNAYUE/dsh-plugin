@@ -1,0 +1,7 @@
+- insert:
+    - id: desktop-notify
+      name: '@local/dsh-desktop-notify'
+      config:
+        approval: true
+        questions: true
+        maxBodyLength: 100

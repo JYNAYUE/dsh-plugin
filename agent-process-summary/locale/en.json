@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Agent process summary",
+    "description": "Shows one model-written sentence above each visible reply, summarizing what the agent did between the previous reply and this one: files read or edited, commands run, searches, thinking, failures, and retries. When the user interjects mid-task, the process before the interjection is summarized right away, above the user's message. Each reply (or interjection) triggers one small model request; set modelSummary.mode to rules in cordis.patch.yml to stop the requests, or disable the bundle to remove the row.",
+    "detail": "docs/DETAIL.md"
+  }
+}

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="300" viewBox="0 0 640 300" role="img" aria-label="A failed Turn with an error row and a Continue button underneath">
+  <rect x="40" y="46" width="560" height="210" rx="14" fill="#ffffff" stroke="#e2e6ee" stroke-width="1.5"/>
+  <circle cx="74" cy="88" r="5" fill="#e5484d"/>
+  <rect x="90" y="82" width="92" height="11" rx="3" fill="#e5484d"/>
+  <rect x="192" y="82" width="248" height="11" rx="3" fill="#c9d0dc"/>
+  <g transform="translate(57 121)" fill="none" stroke="#2f6bd0" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M23 4v6h-6"/>
+    <path d="M20.49 15a9 9 0 1 1-2.12-9.36L23 10"/>
+  </g>
+  <rect x="96" y="132" width="188" height="10" rx="3" fill="#c9d0dc"/>
+  <rect x="468" y="120" width="112" height="34" rx="9" fill="#2f6bd0"/>
+  <path d="M492 130.5 502 137l-10 6.5Z" fill="#ffffff"/>
+  <rect x="510" y="132" width="54" height="10" rx="3" fill="#ffffff" opacity="0.92"/>
+  <rect x="90" y="192" width="380" height="9" rx="3" fill="#e4e8ef"/>
+  <rect x="90" y="212" width="294" height="9" rx="3" fill="#e4e8ef"/>
+</svg>

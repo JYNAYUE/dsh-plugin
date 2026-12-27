@@ -1,0 +1,3 @@
+- insert:
+    - id: auto-default-permission
+      name: '@local/dsh-auto-default-permission'

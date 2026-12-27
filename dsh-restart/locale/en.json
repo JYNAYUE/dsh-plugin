@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Restart Harness",
+    "description": "Adds a restart control to the window's title band, immediately left of the minimize button. Clicking it and confirming restarts the Desktop app and its Host, so newly installed or updated Host plugins take effect without closing the window by hand. The app is closed directly: running answers, tool calls, and terminals are interrupted, while session logs and history are kept. The control appears only in the Windows Desktop window."
+  }
+}
